@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Math">
+      <UniqueIdentifier>{40f9af77-da83-410b-bed9-79b5b151a126}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Math">
+      <UniqueIdentifier>{7406707e-b79b-436d-b48b-8dda92a61f37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Math\MathTest">
+      <UniqueIdentifier>{2eef30ab-5899-4221-8a5b-5fe8fa8ac2e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Math\MathTest">
+      <UniqueIdentifier>{f12ac351-4383-4ae1-8f5b-b548526aa215}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Rasterization">
+      <UniqueIdentifier>{0e2d988a-96ab-4771-b82b-b859ef924c7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Rasterization">
+      <UniqueIdentifier>{cd90193b-7031-4f6e-8d77-ce2a6b158e84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Camera">
+      <UniqueIdentifier>{ca046f98-a493-499e-9edb-548cefa17c24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Camera">
+      <UniqueIdentifier>{c9e376f8-8f5e-4c09-97b8-2d09399f4183}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Pipeline">
+      <UniqueIdentifier>{bf10da0f-66e7-4726-a8d0-2db1d28b704d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Pipeline">
+      <UniqueIdentifier>{831899f4-9af9-4076-ad92-172f872ba0a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CameraControls">
+      <UniqueIdentifier>{e8521867-3168-4767-a4ae-0c5abda754e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CameraControls">
+      <UniqueIdentifier>{8122dfe7-bffa-4572-a674-c328980ecbe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\OBJparsing">
+      <UniqueIdentifier>{077bc3be-db97-4d90-8a1a-80e1e9f888e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OBJparsing">
+      <UniqueIdentifier>{4075df7d-44e4-4931-a41d-5307acaa79b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\TextureImageLoading">
+      <UniqueIdentifier>{4a10e854-2d52-41a9-8be9-789c3e29bb0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\TextureImageLoading">
+      <UniqueIdentifier>{1c95892d-1e20-451e-b521-0ae20c1111b3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="vec3.c">
+      <Filter>Source Files\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="vec3test.c">
+      <Filter>Source Files\Math\MathTest</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix4.c">
+      <Filter>Source Files\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="rasterization.c">
+      <Filter>Source Files\Rasterization</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.c">
+      <Filter>Source Files\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="pipeline.c">
+      <Filter>Source Files\Pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="camera_controls.c">
+      <Filter>Source Files\CameraControls</Filter>
+    </ClCompile>
+    <ClCompile Include="OBJparsing.c">
+      <Filter>Source Files\OBJparsing</Filter>
+    </ClCompile>
+    <ClCompile Include="stb_image.c">
+      <Filter>Source Files\TextureImageLoading</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="vec3.h">
+      <Filter>Header Files\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="vec3test.h">
+      <Filter>Header Files\Math\MathTest</Filter>
+    </ClInclude>
+    <ClInclude Include="matrix4.h">
+      <Filter>Header Files\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="rasterization.h">
+      <Filter>Header Files\Rasterization</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>Header Files\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="pipeline.h">
+      <Filter>Header Files\Pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="camera_controls.h">
+      <Filter>Header Files\CameraControls</Filter>
+    </ClInclude>
+    <ClInclude Include="objparsing.h">
+      <Filter>Header Files\OBJparsing</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

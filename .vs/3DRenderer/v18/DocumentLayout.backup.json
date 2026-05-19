@@ -1,0 +1,276 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\stb_image.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:stb_image.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\OBJparsing.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:OBJparsing.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:rasterization.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:pipeline.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:matrix4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:camera.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:camera_controls.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:matrix4.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\vec3.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:vec3.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:pipeline.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\objparsing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:objparsing.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:rasterization.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{913D8A53-1982-4396-8821-952810857D7E}|3DRenderer.vcxproj|solutionrelative:camera_controls.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\CommCtrl.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommCtrl.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\CommCtrl.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\CommCtrl.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-05T20:50:20.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "vec3.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\vec3.h",
+              "RelativeDocumentMoniker": "vec3.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\vec3.h",
+              "RelativeToolTip": "vec3.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T18:49:57.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "camera.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.h",
+              "RelativeDocumentMoniker": "camera.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.h",
+              "RelativeToolTip": "camera.h",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T18:36:16.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "camera.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.c",
+              "RelativeDocumentMoniker": "camera.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera.c",
+              "RelativeToolTip": "camera.c",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAewDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-17T14:51:23.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "rasterization.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.c",
+              "RelativeDocumentMoniker": "rasterization.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.c",
+              "RelativeToolTip": "rasterization.c",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-17T13:32:24.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "rasterization.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.h",
+              "RelativeDocumentMoniker": "rasterization.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\rasterization.h",
+              "RelativeToolTip": "rasterization.h",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-03T22:04:25.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "camera_controls.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.c",
+              "RelativeDocumentMoniker": "camera_controls.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.c",
+              "RelativeToolTip": "camera_controls.c",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwDEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-17T14:48:58.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "pipeline.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.h",
+              "RelativeDocumentMoniker": "pipeline.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.h",
+              "RelativeToolTip": "pipeline.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T14:39:00.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OBJparsing.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\OBJparsing.c",
+              "RelativeDocumentMoniker": "OBJparsing.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\OBJparsing.c",
+              "RelativeToolTip": "OBJparsing.c",
+              "ViewState": "AgIAAHQBAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-17T13:07:36.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\main.c*",
+              "RelativeToolTip": "main.c*",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAHcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-17T13:19:06.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "objparsing.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\objparsing.h",
+              "RelativeDocumentMoniker": "objparsing.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\objparsing.h",
+              "RelativeToolTip": "objparsing.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T13:06:48.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "pipeline.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.c",
+              "RelativeDocumentMoniker": "pipeline.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\pipeline.c",
+              "RelativeToolTip": "pipeline.c",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-16T23:27:31.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "stb_image.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\stb_image.c",
+              "RelativeDocumentMoniker": "stb_image.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\stb_image.c",
+              "RelativeToolTip": "stb_image.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-14T22:06:18.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "camera_controls.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.h",
+              "RelativeDocumentMoniker": "camera_controls.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\camera_controls.h",
+              "RelativeToolTip": "camera_controls.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-17T19:01:34.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "matrix4.h",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.h",
+              "RelativeDocumentMoniker": "matrix4.h",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.h",
+              "RelativeToolTip": "matrix4.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-15T15:56:15.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "matrix4.c",
+              "DocumentMoniker": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.c",
+              "RelativeDocumentMoniker": "matrix4.c",
+              "ToolTip": "D:\\VKRPROJECTDIR\\3DRendererPureCbackupEducationalVersion\\3DRenderer\\matrix4.c",
+              "RelativeToolTip": "matrix4.c",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAAAA0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-14T15:11:47.814Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

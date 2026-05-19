@@ -1,0 +1,25 @@
+﻿  OBJparsing.c
+  camera.c
+  camera_controls.c
+  main.c
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(41,22): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(42,19): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(43,21): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(45,25): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(24,10): warning C4101: 'projection_matrix': unreferenced local variable
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(51,41): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(52,41): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\camera.c(53,41): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  matrix4.c
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\matrix4.c(161,43): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\matrix4.c(190,43): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\matrix4.c(243,43): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  pipeline.c
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\pipeline.c(43,83): warning C4244: 'function': conversion from 'int' to 'const float', possible loss of data
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\pipeline.c(43,97): warning C4244: 'function': conversion from 'int' to 'const float', possible loss of data
+  vec3.c
+  vec3test.c
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\vec3test.c(9,43): warning C4028: formal parameter 2 different from declaration
+C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\vec3test.c(9,57): warning C4028: formal parameter 3 different from declaration
+  Generating Code...
+  3DRenderer.vcxproj -> C:\Users\arsen\Desktop\New folder\3DRendererPureCbackupEducationalVersion\3DRenderer\x64\Debug\3DRenderer.exe

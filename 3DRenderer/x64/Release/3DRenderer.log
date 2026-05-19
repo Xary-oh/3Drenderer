@@ -1,0 +1,13 @@
+﻿  main.c
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(160,41): warning C4133: 'function': incompatible types - from 'const wchar_t *' to 'const char *'
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(128,5): warning C4133: 'initializing': incompatible types - from 'char [294]' to 'const wchar_t *'
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(134,5): warning C4133: 'initializing': incompatible types - from 'char [234]' to 'const wchar_t *'
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(141,5): warning C4133: 'initializing': incompatible types - from 'char [308]' to 'const wchar_t *'
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(146,5): warning C4133: 'initializing': incompatible types - from 'char [270]' to 'const wchar_t *'
+D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\main.c(151,5): warning C4133: 'initializing': incompatible types - from 'char [270]' to 'const wchar_t *'
+  Generating code
+  0 of 212 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  3DRenderer.vcxproj -> D:\VKRPROJECTDIR\3DRendererPureCbackupEducationalVersion\3DRenderer\x64\Release\3DRenderer.exe
